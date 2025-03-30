@@ -41,7 +41,7 @@ If you are using Docker to run PostgreSQL, follow these steps:
 
 1. Start a PostgreSQL container:
    ```sh
-   docker run --shm-size=1g --name watmovie-prod -e POSTGRES_USER=watmovieuser -e POSTGRES_PASSWORD=watmovie -e POSTGRES_DB=watmovie -p 5432:5432 -d postgres -c shared_buffers=2GB -c work_mem=32MB
+   docker run --shm-size=2g --name watmovie-prod -e POSTGRES_USER=watmovieuser -e POSTGRES_PASSWORD=watmovie -e POSTGRES_DB=watmovie -p 5432:5432 -d postgres -c shared_buffers=2GB -c work_mem=32MB
    ```
 2. Copy the zipped dump file into the container:
    ```sh
